@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "name": "Chicken Breast",
+      "quantity": 6,
+      "par_level": 12,
+      "unit": "kg"
+    },
+    {
+      "name": "Burger Buns",
+      "quantity": 35,
+      "par_level": 50,
+      "unit": "pcs"
+    },
+    {
+      "name": "Fries",
+      "quantity": 22,
+      "par_level": 20,
+      "unit": "kg"
+    }
+  ]
+}
